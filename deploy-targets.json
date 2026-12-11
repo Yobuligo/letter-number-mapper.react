@@ -1,0 +1,9 @@
+{
+    "targets": {
+        "prod": {
+            "hostName": "verena",
+            "envFile": ".env.production",
+            "imagePrefix": "prod-letter-number-mapper-frontend"
+        }
+    }
+}
